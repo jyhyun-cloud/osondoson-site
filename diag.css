@@ -1,0 +1,14 @@
+/* 무료 진단 신청 창 (첫 화면과 무료 자료 페이지 공통) */
+.d-card { width: 100%; padding: 28px; border-radius: 16px; background: #FFFFFF; color: #26282B; color-scheme: light; text-align: left; }
+.d-form { display: flex; flex-direction: column; gap: 18px; } .d-form[hidden], .d-done[hidden], .d-msg[hidden] { display: none; }
+.d-form label { display: block; font-weight: 600; } .d-form label i { font-style: normal; font-weight: 400; font-size: 14px; color: #6A6D72; margin-left: 4px; }
+.d-form input[type=text], .d-form input[type=tel], .d-form textarea { display: block; width: 100%; margin-top: 8px; min-height: 52px; padding: 13px 14px; border: 1px solid #B9BBBE; border-radius: 8px; background: #FFFFFF; color: #26282B; font: 400 16px/1.5 var(--sans); }
+.d-form textarea { min-height: 84px; resize: vertical; } .d-form ::placeholder { color: #85888D; } .d-form :focus-visible { outline: 3px solid #B23A2E; outline-offset: 1px; } .d-form [aria-invalid=true] { border-color: #B23A2E; }
+.d-form .d-agree { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 10px; font-weight: 400; cursor: pointer; } .d-agree input { width: 24px; height: 24px; margin: 1px 0 0; accent-color: #B23A2E; }
+.d-more { margin: -8px 0 0; font-size: 14px; color: #55585D; } .d-more summary { display: inline-block; padding: 6px 0; font-size: 14px; font-weight: 400; color: #55585D; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; list-style: none; } .d-more summary::after, .d-more summary::-webkit-details-marker { content: none; display: none; } .d-card details.d-more { border: 0; margin: -8px 0 0; } .d-card .d-more p { margin: 4px 0 0; padding: 0; color: #55585D; font-size: 14px; }
+.d-form button { min-height: 56px; border: 0; border-radius: 8px; background: #B23A2E; color: #FFFFFF; font: 700 18px/1 var(--sans); cursor: pointer; } .d-form button:hover { background: #96301F; } .d-form button:disabled { background: #85888D; cursor: default; }
+.d-msg { margin: 0; color: #B23A2E !important; font-weight: 600; } .d-trap { position: absolute; left: -9999px; }
+.d-done { outline: none; } .d-done b { display: block; font-size: 22px; letter-spacing: -0.025em; } .d-card .d-done p { margin: 8px 0 0; color: #55585D; }
+.d-foot { margin: 14px 0 0; font-size: 14px; color: #D6D8DA; }
+.d-tel { display: none; } .d-tel a { color: #FFFFFF; font-weight: 700; }
+@media (max-width: 760px) { .d-card { padding: 22px 18px; } .d-tel { display: block; margin-top: 8px; font-size: 16px; } .close .ask, .close .tel, .close .lead ul, .close .wrap > div:first-child ul { display: none; } #diag { padding-top: 48px; } #diag .split { gap: 24px; } }
