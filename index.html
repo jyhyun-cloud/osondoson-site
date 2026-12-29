@@ -82,12 +82,12 @@ em { font-style: normal; color: var(--accent); }
 /* header */
 .top { position: sticky; top: 0; z-index: 30; background: var(--bg); border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top, 0px); }
 .top .wrap { display: flex; align-items: center; gap: 48px; height: 72px; }
-.logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; text-decoration: none; letter-spacing: -0.03em; }
-.logo-mark { width: 26px; height: 26px; }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; text-decoration: none; letter-spacing: -0.03em; white-space: nowrap; } .logo img { height: 30px; width: auto; }
 .top nav { display: flex; gap: 32px; }
 .top nav a { text-decoration: none; color: var(--soft); padding-block: 12px; }
 .top nav a:hover { color: var(--ink); }
-.top .btn { margin-left: auto; min-height: 44px; padding-inline: 20px; }
+.cta { margin-left: auto; display: flex; gap: 8px; } .top .btn { min-height: 46px; padding-inline: 20px; gap: 8px; font-weight: 700; border-width: 2px; } .top .btn svg { width: 18px; height: 18px; flex: none; }
+.cta-free { border-color: #F6B035; background: #F6B035; color: #26282B; } .cta-free:hover { background: #FFC04F; border-color: #FFC04F; } .cta-diag { border-color: #B23A2E; background: #B23A2E; color: #FFFFFF; } .cta-diag:hover { background: #96301F; border-color: #96301F; }
 
 /* hero */
 .hero { position: relative; overflow: hidden; }
@@ -270,10 +270,10 @@ details[open] summary::after { transform: translateY(3px) rotate(225deg); }
 details p { padding: 0 48px 24px 0; color: var(--soft); }
 
 /* closing + footer */
-.close .split { align-items: end; grid-template-columns: minmax(0, 1fr) auto; }
+.close .split { align-items: start; grid-template-columns: minmax(0, 1fr) minmax(0, 480px); } .close .ask { margin-top: 32px; color: var(--dark-soft); }
 .close h2 { margin-bottom: 16px; }
 .close .lead ul { display: flex; flex-direction: column; gap: 4px; color: var(--dark-soft); }
-.close .act { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
+.close .act { display: flex; flex-direction: column; }
 .close .tel { font-size: var(--h2); font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; text-decoration: none; font-variant-numeric: tabular-nums; }
 .close .act .note { color: var(--dark-soft); max-width: 27em; }
 .frees { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; } .frees a { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; text-decoration: none; background: var(--panel); } .frees a:hover { border-color: var(--ink); }
@@ -289,7 +289,7 @@ footer .nb { white-space: nowrap; }
 /* phone: call bar at the thumb, everything in one column */
 .floatbar { display: none; }
 @media (max-width: 980px) {
-  .top nav { margin-left: auto; } .top nav a:not(.keep) { display: none; } .top nav .keep { white-space: nowrap; } .top .btn { margin-left: 0; } .top .wrap { gap: 20px; }
+  .top nav { display: none; } .top .wrap { gap: 20px; }
   .split, .close .split { grid-template-columns: minmax(0, 1fr); gap: 40px; }
   .hero .wrap { grid-template-columns: minmax(0, 1fr); gap: 56px; justify-items: center; }
   .hero-copy { width: 100%; }
@@ -297,7 +297,7 @@ footer .nb { white-space: nowrap; }
 @media (max-width: 760px) {
   body { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
   .wrap { padding-inline: 20px; }
-  .top .wrap { height: 60px; gap: 14px; } .top .btn { padding-inline: 14px; } .logo { white-space: nowrap; }
+  .top .wrap { height: 60px; gap: 14px; } .cta { gap: 6px; } .top .btn { min-height: 44px; padding-inline: 13px; } .top .btn svg { display: none; } .logo { font-size: 16px; gap: 8px; } .logo img { height: 26px; }
   .sec { padding-block: 72px; }
   .hero .wrap { padding-block: 48px 56px; }
   .hero-copy { gap: 20px; }
@@ -324,15 +324,16 @@ footer .nb { white-space: nowrap; }
   .floatbar .btn { flex: 1; padding-inline: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
-@media (max-width: 380px) { .logo { font-size: 16px; gap: 7px; } .top .wrap { gap: 10px; } .top .btn { padding-inline: 11px; } }
+@media (max-width: 380px) { .logo { gap: 6px; } .top .wrap { gap: 8px; } .top .btn { padding-inline: 10px; font-size: 15px; } } @media (max-width: 350px) { .logo { font-size: 15px; } .logo img { height: 22px; } .cta { gap: 4px; } .top .btn { padding-inline: 7px; font-size: 14px; } }
 </style>
+<link rel="stylesheet" href="diag.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="오손도손 라이프 처음으로"><svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="var(--accent)"/><path d="M9.5 18c2 3 4.3 4.3 6.5 4.3s4.5-1.3 6.5-4.3" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/><circle cx="11.5" cy="12.5" r="2" fill="#fff"/><circle cx="20.5" cy="12.5" r="2" fill="#fff"/></svg>오손도손 라이프</a>
-    <nav aria-label="주요 메뉴"><a href="#work">하는 일</a><a href="#price">가격</a><a href="#process">진행 방식</a><a href="#faq">자주 묻는 질문</a><a class="keep" href="guide/">무료 자료</a></nav>
-    <a class="btn btn-line" href="#diag">무료 진단</a>
+    <a class="logo" href="#top" aria-label="오손도손 라이프 처음으로"><img src="img/logo.png" width="146" height="144" alt="">오손도손 라이프</a>
+    <nav aria-label="주요 메뉴"><a href="#work">하는 일</a><a href="#price">가격</a><a href="#process">진행 방식</a><a href="#faq">자주 묻는 질문</a></nav>
+    <div class="cta"><a class="btn cta-free" href="guide/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5"/><path d="M4.5 20h15"/></svg>무료 자료</a><a class="btn cta-diag" href="#diag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>무료 진단</a></div>
   </div>
 </header>
 
@@ -344,7 +345,7 @@ footer .nb { white-space: nowrap; }
         <p class="kind">음식점 네이버 플레이스 · 카카오맵 정리</p>
         <h1>손님은 가게보다<br><em>플레이스를 먼저</em> 봅니다</h1>
         <p class="sub">검색하고, 사진과 정보를 확인한 뒤에 찾아옵니다. 손님이 안 오는 게 아니라, 비어 있는 플레이스가 손님을 놓치고 있습니다.</p>
-        <div class="btns"><a class="btn btn-main" href="https://docs.google.com/forms/d/e/1FAIpQLSeCn9WWddklxuluxwMmwHbK9qiNddMD9rSOa3hwa1s9Y58ZGw/viewform" target="_blank" rel="noopener">무료 진단 받기</a><a class="btn btn-line" href="#price">가격 보기</a></div>
+        <div class="btns"><a class="btn btn-main" href="#diag">무료 진단 받기</a><a class="btn btn-line" href="#price">가격 보기</a></div>
         <ul class="facts"><li>한 번 결제 10만원부터</li><li>월 결제·약정 없음</li><li>리뷰 조작 없음</li></ul>
       </div>
       <div class="compare-view">
@@ -488,8 +489,21 @@ footer .nb { white-space: nowrap; }
 
   <section id="diag" class="sec dark close">
     <div class="wrap split">
-      <div class="lead"><h2>우리 가게는<br><em>어디가 비어</em> 있을까요?</h2><p>가게 이름만 알려 주시면 손님 눈으로 살펴보고 정리해 드립니다.</p><ul><li>검색에 걸리는 업종과 키워드인지</li><li>첫 사진과 메뉴 사진이 먹음직스러운지</li><li>주차·영업시간 같은 정보가 채워졌는지</li></ul></div>
-      <div class="act"><a class="tel" href="tel:01023952736">010-2395-2736</a><div class="btns"><a class="btn btn-main" href="https://docs.google.com/forms/d/e/1FAIpQLSeCn9WWddklxuluxwMmwHbK9qiNddMD9rSOa3hwa1s9Y58ZGw/viewform" target="_blank" rel="noopener">무료 진단 신청하기</a><a class="btn btn-kakao" data-kakao hidden target="_blank" rel="noopener">카톡으로 물어보기</a><a class="btn btn-line" href="tel:01023952736">전화 상담</a></div><p class="note">신청서는 구글 설문에서 작성합니다(1분). 진단만 받으셔도 괜찮고, 원치 않으시면 영업 전화는 드리지 않습니다.</p></div>
+      <div class="lead"><h2>우리 가게는<br><em>어디가 비어</em> 있을까요?</h2><p>가게 이름과 연락처만 남겨 주시면 손님 눈으로 살펴보고 정리해 드립니다.</p><ul><li>검색에 걸리는 업종과 키워드인지</li><li>첫 사진과 메뉴 사진이 먹음직스러운지</li><li>주차·영업시간 같은 정보가 채워졌는지</li></ul><p class="ask">전화가 편하시면</p><a class="tel" href="tel:01023952736">010-2395-2736</a><a class="btn btn-kakao" data-kakao hidden target="_blank" rel="noopener">카톡으로 물어보기</a></div>
+      <div class="act"><div class="d-card">
+        <form class="d-form" id="diag-form" data-page="첫 화면" novalidate>
+          <label>가게 이름과 동네<input type="text" name="shop" maxlength="80" autocomplete="organization" placeholder="예) ○○감자탕, 시흥 장현동" required></label>
+          <label>연락처<input type="tel" name="tel" maxlength="20" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000" required></label>
+          <label>궁금한 점<i>안 적으셔도 됩니다</i><textarea name="memo" maxlength="1000" rows="2" placeholder="예) 검색해도 가게가 잘 안 나와요"></textarea></label>
+          <div class="d-trap" aria-hidden="true"><label>비워 두세요<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="d-agree"><input type="checkbox" name="agree" required><span>개인정보 수집·이용에 동의합니다 (필수)</span></label>
+          <details class="d-more"><summary>수집 내용 보기</summary><p>항목: 가게 이름과 동네, 연락처, 궁금한 점(선택) · 목적: 무료 진단 안내와 상담 연락 · 보관: 상담이 끝난 뒤 6개월 안에 삭제(계약하시면 법령이 정한 기간). 동의하지 않으실 수 있지만, 그러면 신청을 받을 수 없습니다. <a href="privacy.html" target="_blank" rel="noopener">전체 내용 보기</a></p></details>
+          <p class="d-msg" role="alert" hidden></p>
+          <button type="submit">무료 진단 신청하기</button>
+        </form>
+        <div class="d-done" id="diag-done" tabindex="-1" role="status" hidden><b>신청이 접수됐습니다</b><p>손님 눈으로 가게 플레이스를 살펴본 뒤, 남겨 주신 번호로 연락드리겠습니다.</p></div>
+      </div>
+      <p class="d-foot">진단만 받으셔도 괜찮고, 원치 않으시면 영업 전화는 드리지 않습니다.<span class="d-tel"> 전화가 편하시면 <a href="tel:01023952736">010-2395-2736</a></span></p></div>
     </div>
   </section>
 </main>
@@ -502,7 +516,7 @@ footer .nb { white-space: nowrap; }
 </footer>
 
 <div class="floatbar" role="region" aria-label="빠른 상담">
-  <a class="btn btn-main" href="https://docs.google.com/forms/d/e/1FAIpQLSeCn9WWddklxuluxwMmwHbK9qiNddMD9rSOa3hwa1s9Y58ZGw/viewform" target="_blank" rel="noopener">무료 진단 받기</a>
+  <a class="btn btn-main" href="#diag">무료 진단 받기</a>
   <a class="btn btn-kakao" data-kakao hidden target="_blank" rel="noopener">카톡 상담</a>
   <a class="btn btn-line" href="tel:01023952736">전화 상담</a>
 </div>
@@ -619,5 +633,6 @@ if (/^https:\/\/open\.kakao\.com\//.test(KAKAO_URL)) document.querySelectorAll('
   new IntersectionObserver(function (e) { seen = e[0].isIntersecting; if (!seen) halt(); else if (!stopped && (!still || sound)) play(cur < 0 ? 0 : cur); }, { threshold: 0.35 }).observe(list);
 })();
 </script>
+<script src="diag.js"></script>
 </body>
 </html>
