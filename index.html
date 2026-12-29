@@ -490,19 +490,20 @@ footer .nb { white-space: nowrap; }
 
   <section id="diag" class="sec dark close">
     <div class="wrap split">
-      <div class="lead"><h2>우리 가게는<br><em>어디가 비어</em> 있을까요?</h2><p>가게 이름과 연락처만 남겨 주시면 손님 눈으로 살펴보고 정리해 드립니다.</p><ul><li>검색에 걸리는 업종과 키워드인지</li><li>첫 사진과 메뉴 사진이 먹음직스러운지</li><li>주차·영업시간 같은 정보가 채워졌는지</li></ul><p class="ask">전화가 편하시면</p><a class="tel" href="tel:01023952736">010-2395-2736</a><a class="btn btn-kakao" data-kakao hidden target="_blank" rel="noopener">카톡으로 물어보기</a></div>
+      <div class="lead"><h2>우리 가게는<br><em>어디가 비어</em> 있을까요?</h2><p>가게 이름과 휴대폰 번호를 남겨 주시면, 손님 눈으로 살펴보고 영업일 3일 안에 <b>1장짜리 진단서</b>를 문자로 보내 드립니다.</p><ul><li>검색에 걸리는 업종과 키워드인지</li><li>첫 사진과 메뉴 사진이 먹음직스러운지</li><li>주차·영업시간 같은 정보가 채워졌는지</li></ul><a class="d-sample" href="img/report-sample.png" target="_blank" rel="noopener"><span><img src="img/report-sample.png" width="1588" height="2246" loading="lazy" alt="가상의 감자탕집으로 만든 1장 진단서 예시"></span><b>이런 진단서를 받습니다</b><small>눌러서 크게 보기 · 가상의 가게로 만든 예시</small></a><p class="ask">전화가 편하시면</p><a class="tel" href="tel:01023952736">010-2395-2736</a><a class="btn btn-kakao" data-kakao hidden target="_blank" rel="noopener">카톡으로 물어보기</a></div>
       <div class="act"><div class="d-card">
         <form class="d-form" id="diag-form" data-page="첫 화면" novalidate>
           <label>가게 이름과 동네<input type="text" name="shop" maxlength="80" autocomplete="organization" placeholder="예) ○○감자탕, 시흥 장현동" required></label>
-          <label>연락처<input type="tel" name="tel" maxlength="20" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000" required></label>
-          <label>궁금한 점<i>안 적으셔도 됩니다</i><textarea name="memo" maxlength="1000" rows="2" placeholder="예) 검색해도 가게가 잘 안 나와요"></textarea></label>
+          <label>진단서 받을 휴대폰 번호<input type="tel" name="tel" maxlength="20" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000" required></label>
+          <fieldset class="d-worry"><legend>요즘 가장 큰 고민<i>여러 개 고르셔도 됩니다</i></legend><div><label><input type="checkbox" name="worry" value="검색해도 가게가 안 나와요"><span>검색해도 가게가 안 나와요</span></label><label><input type="checkbox" name="worry" value="사진이 맛없어 보여요"><span>사진이 맛없어 보여요</span></label><label><input type="checkbox" name="worry" value="주차·영업시간 문의가 많아요"><span>주차·영업시간 문의가 많아요</span></label><label><input type="checkbox" name="worry" value="예약·전화를 자주 놓쳐요"><span>예약·전화를 자주 놓쳐요</span></label><label><input type="checkbox" name="worry" value="잘 모르겠어요"><span>잘 모르겠어요</span></label></div></fieldset>
+          <label>더 궁금한 점<i>안 적으셔도 됩니다</i><textarea name="memo" maxlength="1000" rows="2" placeholder="예) 점심 손님을 더 받고 싶어요"></textarea></label>
           <div class="d-trap" aria-hidden="true"><label>비워 두세요<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
           <label class="d-agree"><input type="checkbox" name="agree" required><span>개인정보 수집·이용에 동의합니다 (필수)</span></label>
-          <details class="d-more"><summary>수집 내용 보기</summary><p>항목: 가게 이름과 동네, 연락처, 궁금한 점(선택) · 목적: 무료 진단 안내와 상담 연락 · 보관: 상담이 끝난 뒤 6개월 안에 삭제(계약하시면 법령이 정한 기간). 동의하지 않으실 수 있지만, 그러면 신청을 받을 수 없습니다. <a href="privacy.html" target="_blank" rel="noopener">전체 내용 보기</a></p></details>
+          <details class="d-more"><summary>수집 내용 보기</summary><p>항목: 가게 이름과 동네, 휴대폰 번호, 고민과 궁금한 점(선택) · 목적: 무료 진단서 문자 발송과 상담 연락 · 보관: 상담이 끝난 뒤 6개월 안에 삭제(계약하시면 법령이 정한 기간). 동의하지 않으실 수 있지만, 그러면 신청을 받을 수 없습니다. <a href="privacy.html" target="_blank" rel="noopener">전체 내용 보기</a></p></details>
           <p class="d-msg" role="alert" hidden></p>
-          <button type="submit">무료 진단 신청하기</button>
+          <button type="submit">무료 진단서 신청하기</button>
         </form>
-        <div class="d-done" id="diag-done" tabindex="-1" role="status" hidden><b>신청이 접수됐습니다</b><p>손님 눈으로 가게 플레이스를 살펴본 뒤, 남겨 주신 번호로 연락드리겠습니다.</p></div>
+        <div class="d-done" id="diag-done" tabindex="-1" role="status" hidden><b>신청이 접수됐습니다</b><p>손님 눈으로 가게 플레이스를 살펴본 뒤, 영업일 3일 안에 진단서를 문자로 보내 드리겠습니다.</p></div>
       </div>
       <p class="d-foot">진단만 받으셔도 괜찮고, 원치 않으시면 영업 전화는 드리지 않습니다.<span class="d-tel"> 전화가 편하시면 <a href="tel:01023952736">010-2395-2736</a></span></p></div>
     </div>
