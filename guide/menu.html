@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>뺄 메뉴 고르는 표 | 오손도손 라이프</title>
+<meta name="description" content="적게 팔린 메뉴 5개를 적고 해당하는 칸만 누르면 먼저 빼 볼 메뉴를 알려 주는 음식점 메뉴 정리 표.">
+<link rel="canonical" href="https://www.osondosonlife.co.kr/guide/menu.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="오손도손 라이프">
+<meta property="og:title" content="뺄 메뉴 고르는 표">
+<meta property="og:description" content="적게 팔린 메뉴 5개를 적고 해당하는 칸만 누르면 먼저 빼 볼 메뉴를 알려 주는 음식점 메뉴 정리 표.">
+<meta property="og:url" content="https://www.osondosonlife.co.kr/guide/menu.html">
+<meta property="og:image" content="https://www.osondosonlife.co.kr/img/og-image.jpg">
+<link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body data-guide="menu">
+<header class="top"><div class="wrap">
+  <a class="logo" href="../" aria-label="오손도손 라이프 홈으로"><svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="var(--accent)"/><path d="M9.5 18c2 3 4.3 4.3 6.5 4.3s4.5-1.3 6.5-4.3" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/><circle cx="11.5" cy="12.5" r="2" fill="#fff"/><circle cx="20.5" cy="12.5" r="2" fill="#fff"/></svg>오손도손 라이프</a>
+  <nav aria-label="주요 메뉴"><a href="../#work">하는 일</a><a href="../#price">가격</a><a href="../#process">진행 방식</a><a href="../#faq">자주 묻는 질문</a><a href="./" aria-current="true">무료 자료</a></nav>
+  <a class="btn btn-line" href="#diag">무료 진단</a>
+</div></header>
+<main>
+<div class="wrap narrow"><div class="intro"><a class="back" href="./">← 무료 자료 모두 보기</a><h1><em>뺄 메뉴</em> 고르는 표</h1><p>감이 아니라 판매 기록으로 하나만 골라 보세요. 포스기에서 최근 3개월 판매 수를 보고 적게 나간 메뉴 5개를 적으면 됩니다.</p></div>
+<section class="block"><h2>메뉴 5개 적고 눌러 보기</h2><p class="desc">해당하는 칸을 누르면 ○가 하나씩 늘어납니다.</p><div class="rows" id="rows" data-kind="menu"></div><template id="row"><div class="f"><label>메뉴 이름<input type="text" data-k="name" maxlength="30" autocomplete="off"></label><label>3개월 판매 수<input type="number" data-k="qty" min="0" inputmode="numeric"></label></div><div class="tags"><label><input type="checkbox" data-k="a">이 메뉴만 쓰는 재료가 있다</label><label><input type="checkbox" data-k="b">다른 메뉴보다 적게 남는다</label><label><input type="checkbox" data-k="c">바쁠 때 주방이 밀린다</label></div><p class="out"></p></template>
+<p class="copy" id="pick" aria-live="polite" style="font-weight:700;font-size:18px"></p><div class="btns"><button class="btn btn-main small" id="add" type="button">메뉴 추가</button><button class="btn btn-line small" id="wipe" type="button">모두 지우기</button></div>
+<p class="tip">단골이 꼭 찾는 메뉴, 아이 손님 때문에 필요한 메뉴는 적게 팔려도 남겨 두세요. 적은 내용은 지금 쓰시는 기기에만 남고 저희에게 보내지지 않습니다.</p></section>
+<section class="block"><h2>고른 다음에는</h2><ol class="steps"><li><div><h3>하나만 2주 동안 빼 봅니다</h3><p>찾은 손님이 몇 명인지, 버리는 재료가 줄었는지, 주방이 덜 밀렸는지 보세요.</p></div></li><li><div><h3>찾는 손님이 거의 없으면 정리합니다</h3><p>아쉬워하는 손님이 많으면 다시 넣으면 됩니다.</p></div></li><li><div><h3>메뉴판을 같은 날 모두 고칩니다</h3><p>매장 메뉴판, 네이버 플레이스 메뉴와 메뉴판 사진, 배달앱까지. 없는 메뉴를 보고 오시는 손님이 생기지 않습니다.</p></div></li></ol></section>
+<aside class="next" aria-label="무료 진단 안내"><div><h2 id="next-h">메뉴를 정리했다면, 네이버 메뉴도 맞아야 합니다</h2><p id="next-p">없어진 메뉴나 지난 가격이 남아 있지 않은지 무료로 봐 드립니다.</p></div><div class="btns"><a class="btn btn-main" href="https://docs.google.com/forms/d/e/1FAIpQLSeCn9WWddklxuluxwMmwHbK9qiNddMD9rSOa3hwa1s9Y58ZGw/viewform" target="_blank" rel="noopener">무료 진단 신청하기</a><a class="btn btn-line" href="#about">어떤 곳인지 보기</a></div></aside>
+<section class="block"><h2>이미지로 저장하기</h2><p class="desc">이미지를 누르면 크게 열립니다. 길게 눌러 휴대폰에 저장하세요.</p><div class="imgs"><a href="img/menu-1.png" target="_blank"><img src="img/menu-1.png" width="1080" height="1350" loading="lazy" alt="뺄 메뉴 고르는 순서"></a><a href="img/menu-2.png" target="_blank"><img src="img/menu-2.png" width="1080" height="1350" loading="lazy" alt="작성 예시(숫자는 모두 예시)"></a><a href="img/menu-3.png" target="_blank"><img src="img/menu-3.png" width="1080" height="1350" loading="lazy" alt="빈 표"></a></div></section></div>
+</main>
+<section class="about" id="about"><div class="wrap">
+<div class="about-top"><div><h2>자료를 만든 <em>오손도손 라이프</em>는<br>음식점 플레이스를 정리합니다</h2><p>손님이 검색했을 때 보는 네이버 플레이스와 카카오맵의 사진, 메뉴, 영업 정보를 대신 채워 드립니다.</p><a class="btn btn-main" href="../">홈페이지에서 전체 보기</a></div>
+<div><div class="pair"><figure><img src="../img/shoot-before.jpg" alt="휴대폰으로 찍어 어수선한 감자탕 상차림" loading="lazy"><figcaption>정리 전</figcaption></figure><figure><img src="../img/shoot-after.jpg" alt="빛과 각도를 맞춘 감자탕 상차림" loading="lazy"><figcaption>정리 후</figcaption></figure></div><p class="note">이해를 돕기 위한 예시이며, ‘정리 후’ 사진은 AI로 만들었습니다.</p></div></div>
+<ul class="facts"><li><a href="../#work"><span>하는 일</span><b>검색, 사진, 영업 정보, 예약까지</b><i>비어 있는 곳 보기 →</i></a></li><li><a href="../#price"><span>가격</span><b>한 번 결제 10만~50만원</b><i>부가세 별도 · 가격 비교하기 →</i></a></li><li><a href="../#process"><span>진행 방식</span><b>방문은 세 번이면 됩니다</b><i>순서 보기 →</i></a></li><li><a href="../#faq"><span>자주 묻는 질문</span><b>계정 비밀번호는 받지 않습니다</b><i>답변 보기 →</i></a></li></ul>
+</div></section>
+<section class="close" id="diag"><div class="wrap"><div><h2>우리 가게는 <em>어디가 비어</em> 있을까요?</h2><p>가게 이름만 알려 주시면 손님 눈으로 살펴보고 정리해 드립니다.</p><ul><li>검색에 걸리는 업종과 키워드인지</li><li>첫 사진과 메뉴 사진이 먹음직스러운지</li><li>주차·영업시간 같은 정보가 채워졌는지</li></ul></div>
+<div class="act"><div class="btns"><a class="btn btn-main" href="https://docs.google.com/forms/d/e/1FAIpQLSeCn9WWddklxuluxwMmwHbK9qiNddMD9rSOa3hwa1s9Y58ZGw/viewform" target="_blank" rel="noopener">무료 진단 신청하기</a><a class="btn btn-line" href="tel:01023952736">전화 상담</a></div><p class="note">신청서 작성은 1분이면 됩니다. 진단만 받으셔도 괜찮고, 원치 않으시면 영업 전화는 드리지 않습니다.</p></div></div></section>
+<footer><div class="wrap"><div><p>© 2026 오손도손 라이프 · 010-2395-2736</p><nav aria-label="아래 링크"><a href="../">홈</a><a href="./">무료 자료</a><a href="../privacy.html">개인정보처리방침</a></nav></div></div></footer>
+<div class="floatbar" role="region" aria-label="빠른 이동"><a class="btn btn-main" href="https://docs.google.com/forms/d/e/1FAIpQLSeCn9WWddklxuluxwMmwHbK9qiNddMD9rSOa3hwa1s9Y58ZGw/viewform" target="_blank" rel="noopener">무료 진단 받기</a><a class="btn btn-line" href="../">홈페이지 보기</a></div>
+<script src="guide.js"></script>
+</body>
+</html>
